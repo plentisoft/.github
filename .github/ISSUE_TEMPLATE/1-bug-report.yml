@@ -1,0 +1,36 @@
+name: Bug report
+description: Report something that behaves differently than expected.
+body:
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Describe what you were doing, what you observed, and how it affected your work.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How can someone reproduce it?
+      description: List the steps or link a small example. If it happens intermittently, describe when you last saw it.
+  - type: input
+    id: environment
+    attributes:
+      label: Where did this happen?
+      description: Include the affected area, version or build, and any relevant device, platform, or configuration.
+  - type: input
+    id: regression
+    attributes:
+      label: When did this last work?
+      description: If this worked before, give the last working version or approximate date.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Add relevant error messages, log excerpts, screenshots, or recordings. Remove credentials and personal data first.

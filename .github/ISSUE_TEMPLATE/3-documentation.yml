@@ -1,0 +1,22 @@
+name: Documentation issue
+description: Flag missing, unclear, or incorrect instructions or examples.
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Where did you find the issue or expect to find guidance?
+      description: Link the page or give the file path, section heading, or topics you searched for.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What were you trying to learn or do?
+      description: Point out the gap or confusing passage. If you followed an example, describe what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction or example
+      description: Share wording, a working example, or a reference if you have one.
