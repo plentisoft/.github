@@ -5,13 +5,16 @@ body:
     id: actual
     attributes:
       label: What happened?
-      description: Describe what you were doing, what you observed, and how it affected your work.
+      value: |-
+        When I [action], [what actually happened].
+        This affected [who or what was affected].
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
       label: What did you expect to happen?
+      value: "After [action], I expected [observable result]."
     validations:
       required: true
   - type: textarea
@@ -19,18 +22,22 @@ body:
     attributes:
       label: How can someone reproduce it?
       description: List the steps or link a small example. If it happens intermittently, describe when you last saw it.
+      value: |-
+        1. Start with [initial state].
+        2. [Action that triggers the problem.]
+        3. Observe [result].
   - type: input
     id: environment
     attributes:
       label: Where did this happen?
-      description: Include the affected area, version or build, and any relevant device, platform, or configuration.
+      placeholder: "Affected area, version or build, device or platform"
   - type: input
     id: regression
     attributes:
       label: When did this last work?
-      description: If this worked before, give the last working version or approximate date.
+      placeholder: "Last working version or approximate date, if known"
   - type: textarea
     id: evidence
     attributes:
       label: Supporting evidence
-      description: Add relevant error messages, log excerpts, screenshots, or recordings. Remove credentials and personal data first.
+      value: "<!-- Paste the exact error, add a screenshot, or link a recording. Remove credentials and personal data first. -->"

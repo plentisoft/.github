@@ -5,18 +5,18 @@ body:
     id: problem
     attributes:
       label: What are you trying to do?
-      description: Describe who needs this and where the current workflow falls short.
+      value: "As [person or team], I need to [task]. Today, [what makes that difficult]."
     validations:
       required: true
   - type: textarea
     id: outcome
     attributes:
       label: What would a successful outcome look like?
-      description: Give an example of what someone could do after the change.
+      value: "When [situation], I want to [action] so that [benefit]."
     validations:
       required: true
   - type: textarea
     id: approaches
     attributes:
       label: Ideas or workarounds
-      description: Share any approach you have in mind or workaround you use today, including its limits.
+      value: "<!-- Describe a possible approach or a workaround you tried and where it falls short. -->"

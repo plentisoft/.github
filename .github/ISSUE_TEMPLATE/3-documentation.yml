@@ -5,18 +5,20 @@ body:
     id: location
     attributes:
       label: Where did you find the issue or expect to find guidance?
-      description: Link the page or give the file path, section heading, or topics you searched for.
+      placeholder: "Page URL, file path, section heading, or search terms"
     validations:
       required: true
   - type: textarea
     id: problem
     attributes:
       label: What were you trying to learn or do?
-      description: Point out the gap or confusing passage. If you followed an example, describe what happened.
+      value: |-
+        I was trying to [task].
+        I got stuck at [passage, example, or missing step] because [reason].
     validations:
       required: true
   - type: textarea
     id: correction
     attributes:
       label: Suggested correction or example
-      description: Share wording, a working example, or a reference if you have one.
+      value: "<!-- Suggest wording, paste a working example, or link a reference. -->"
